@@ -1,0 +1,16 @@
+input_folder: "C:/Users/nicolo.petruzzella/OneDrive - LUTECH SPA/Desktop/ImgNii2"
+output_folder: "C:/Users/nicolo.petruzzella/OneDrive - LUTECH SPA/Desktop/StrategyB"
+fix_folder: "C:/Users/nicolo.petruzzella/OneDrive - LUTECH SPA/Desktop/nattimo/Con problemi/Fixati"
+
+rotation_axis: "z"  # può essere "x", "y" o "z"
+
+
+augmentation_params:
+  zoom_range: [1.0, 1.2]             # 0–20% zoom
+  shift_range: [0.4, 0.4, 0.4]      # < 0.4 voxel shift
+  #shift_range: [30, 30, 30]       
+  rotation_range_deg: [-5, 5]        # rotazione -5° a +5°
+
+
+#.\.venv\Scripts\activate
+#python DataAug3Trans.py
